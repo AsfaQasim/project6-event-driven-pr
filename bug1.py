@@ -1,8 +1,12 @@
 def calculate_average(numbers):
+    # Fix: Guard clause to handle empty list and prevent ZeroDivisionError
+    if not numbers:
+        return 0
+        
     total = 0
     for num in numbers:
         total += num
-    # Bug: division by zero if list is empty
+        
     return total / len(numbers)
 
 def main():
